@@ -1,3 +1,5 @@
+2026-12-08: archiving since the repo is not used anymore
+
 # Postgres Operator
 
 ![Tests](https://github.com/zalando/postgres-operator/workflows/operator-tests/badge.svg)
